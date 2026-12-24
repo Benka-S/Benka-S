@@ -21,14 +21,10 @@
 
 <p align="center"><img src="./assets/divider.svg" width="100%" /></p>
 
-### Multi-Domain Skill Radar & Telemetry
+### Multi-Domain Skill Radar
 
 <p align="center">
   <img src="./assets/skill-radar.svg" alt="Multi-Domain Skill Radar" width="100%" />
-</p>
-
-<p align="center">
-  <img src="./assets/lab-benchmark-bar.svg" alt="Verified Lab Telemetry" width="100%" />
 </p>
 
 <p align="center"><img src="./assets/divider.svg" width="100%" /></p>
