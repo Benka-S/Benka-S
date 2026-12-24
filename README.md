@@ -7,28 +7,17 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/said-benkaddour/"><img src="https://img.shields.io/badge/LinkedIn-Said%20Benkaddour-FF5722?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:benkaddoursaid77@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-14181F?style=for-the-badge&logo=gmail&logoColor=FF5722" /></a>
-  <img src="https://img.shields.io/badge/Location-Rabat--Sal%C3%A9%2C%20MA-3B4F5E?style=for-the-badge&logo=googlemaps&logoColor=E8E1D3" />
-  <img src="https://img.shields.io/badge/Status-Open%20to%20Opportunities-E65100?style=for-the-badge" />
+  <a href="https://www.linkedin.com/in/said-benkaddour/"><img src="https://img.shields.io/badge/LinkedIn-Said%20Benkaddour-FF5722?style=flat-square&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:benkaddoursaid77@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-14181F?style=flat-square&logo=gmail&logoColor=FF5722" /></a>
+  <img src="https://img.shields.io/badge/Rabat--Sal%C3%A9%2C%20Morocco-3B4F5E?style=flat-square&logo=googlemaps&logoColor=E8E1D3" />
+  <img src="https://img.shields.io/badge/Open%20to%20Opportunities-E65100?style=flat-square" />
 </p>
 
 <p align="center"><img src="./assets/divider.svg" width="100%" /></p>
 
-### `whoami`
-
-```yaml
-name: Said Benkaddour (DiiB / @Benka-S)
-background: Systems, Networks & Infrastructure Security (mostly self-taught & certified)
-studying: Licence Professionnelle — Développement & Sécurité (IFIAG × Le CNAM, evening)
-certs: [eJPT+, CCNA (R&S + Intro), Ethical Hacker, Python Essentials 1 & 2]
-mindset: "Measure first. Break it safely. Document the fix. Automate the repeat."
-currently_building:
-  - Open-source campus network rebuild (Open vSwitch + FRR/VyOS + OPNsense)
-  - Hardened DMZ (WAF + SIEM) + decentralized 3-tier web app (React · Node · Flask/FastAPI + MySQL)
-  - Multi-class upgrade for Net-IDS-AI (PyTorch)
-dream: Build real hardware & software systems that scale — one day an electric motorcycle R&D lab
-```
+<p align="center">
+  <img src="./assets/whoami-card.svg" alt="whoami terminal card" width="100%" />
+</p>
 
 <p align="center"><img src="./assets/divider.svg" width="100%" /></p>
 
@@ -103,11 +92,11 @@ dream: Build real hardware & software systems that scale — one day an electric
 
 <p align="center"><img src="./assets/divider.svg" width="100%" /></p>
 
-### Live GitHub Stats & Contribution Snake
+### Live GitHub Telemetry
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Benka-S&show_icons=true&hide_border=true&bg_color=14181F&title_color=FF5722&icon_color=FF5722&text_color=E8E1D3&ring_color=FF5722" height="168" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Benka-S&layout=compact&hide_border=true&bg_color=14181F&title_color=FF5722&text_color=E8E1D3" height="168" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Benka-S&show_icons=true&hide_border=true&bg_color=14181F&title_color=FF5722&icon_color=FF5722&text_color=E8E1D3&ring_color=FF5722&card_width=440" height="166" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Benka-S&layout=compact&hide_border=true&bg_color=14181F&title_color=FF5722&text_color=E8E1D3&card_width=360&langs_count=6" height="166" />
 </p>
 
 <p align="center">
