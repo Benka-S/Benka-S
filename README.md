@@ -104,5 +104,9 @@
 </p>
 
 <p align="center">
-  <sub><code>// BUILT WITH COFFEE, PACKETS, AND WAY TOO MANY TERMINAL TABS — @BENKA-S</code></sub>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Benka-S&bg_color=14181F&color=FF5722&line=FF5722&point=E8E1D3&area=true&area_color=E65100&hide_border=true&custom_title=Orange-Halo%20Contribution%20Graph" alt="Activity Graph" width="100%" />
+</p>
+
+<p align="center">
+  <img src="./assets/footer.svg" alt="Orange-Halo Footer" width="100%" />
 </p>
