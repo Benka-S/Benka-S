@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 260" width="100%">
+  <defs>
+    <linearGradient id="tbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#14181F"/>
+    </linearGradient>
+    <linearGradient id="tline" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3B4F5E"/>
+      <stop offset="65%" stop-color="#FF5722"/>
+      <stop offset="100%" stop-color="#FF8A50"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="920" height="260" rx="12" fill="url(#tbg)" stroke="#3B4F5E" stroke-width="1.5"/>
+  <path d="M 0 28 L 0 0 L 28 0" fill="none" stroke="#FF5722" stroke-width="3"/>
+  <text x="32" y="38" fill="#FF5722" font-family="monospace" font-size="13" font-weight="700" letter-spacing="2">LOG // EVOLUTION TIMELINE (2022 → NEXT)</text>
+  <line x1="32" y1="52" x2="888" y2="52" stroke="#3B4F5E" stroke-width="1" stroke-opacity="0.6"/>
+
+  <!-- Main horizontal line -->
+  <rect x="115" y="124" width="690" height="4" rx="2" fill="url(#tline)"/>
+
+  <!-- Node 1: 2022-2024 -->
+  <circle cx="115" cy="126" r="10" fill="#14181F" stroke="#3B4F5E" stroke-width="3"/>
+  <text x="115" y="96" text-anchor="middle" fill="#8E9AA3" font-family="monospace" font-size="12" font-weight="700">2022 – 2024</text>
+  <rect x="34" y="152" width="162" height="82" rx="8" fill="#182028" stroke="#3B4F5E" stroke-width="1.2"/>
+  <text x="115" y="176" text-anchor="middle" fill="#E8E1D3" font-family="monospace" font-size="12" font-weight="700">HARDWARE &amp; IoT</text>
+  <text x="115" y="198" text-anchor="middle" fill="#8E9AA3" font-family="monospace" font-size="11">Industrial Elec.</text>
+  <text x="115" y="216" text-anchor="middle" fill="#8E9AA3" font-family="monospace" font-size="11">Arduino · ESP32</text>
+
+  <!-- Node 2: 2024-2026 -->
+  <circle cx="345" cy="126" r="10" fill="#14181F" stroke="#E65100" stroke-width="3"/>
+  <text x="345" y="96" text-anchor="middle" fill="#FF8A50" font-family="monospace" font-size="12" font-weight="700">2024 – 2026</text>
+  <rect x="248" y="152" width="194" height="82" rx="8" fill="#182028" stroke="#E65100" stroke-width="1.2"/>
+  <text x="345" y="176" text-anchor="middle" fill="#E8E1D3" font-family="monospace" font-size="12" font-weight="700">SYS, NET &amp; CYBER</text>
+  <text x="345" y="198" text-anchor="middle" fill="#8E9AA3" font-family="monospace" font-size="11">IDOSR (19.67 Secu)</text>
+  <text x="345" y="216" text-anchor="middle" fill="#8E9AA3" font-family="monospace" font-size="11">eJPT+ · CCNA · Python</text>
+
+  <!-- Node 3: NOW -->
+  <circle cx="575" cy="126" r="13" fill="#FF5722" stroke="#E8E1D3" stroke-width="2.5">
+    <animate attributeName="r" values="11;14;11" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="575" y="96" text-anchor="middle" fill="#FF5722" font-family="monospace" font-size="12" font-weight="700">2026 – 2027 (NOW)</text>
+  <rect x="478" y="152" width="194" height="82" rx="8" fill="#1F1816" stroke="#FF5722" stroke-width="1.8"/>
+  <text x="575" y="176" text-anchor="middle" fill="#FF5722" font-family="monospace" font-size="12" font-weight="700">LP DEV &amp; SÉCURITÉ</text>
+  <text x="575" y="198" text-anchor="middle" fill="#E8E1D3" font-family="monospace" font-size="11">GNS3 Campus · PyTorch</text>
+  <text x="575" y="216" text-anchor="middle" fill="#E8E1D3" font-family="monospace" font-size="11">Flask · React · MySQL</text>
+
+  <!-- Node 4: NEXT -->
+  <circle cx="805" cy="126" r="10" fill="#14181F" stroke="#FF8A50" stroke-width="3" stroke-dasharray="3 2"/>
+  <text x="805" y="96" text-anchor="middle" fill="#E8E1D3" font-family="monospace" font-size="12" font-weight="700">NEXT HORIZON</text>
+  <rect x="708" y="152" width="194" height="82" rx="8" fill="#182028" stroke="#3B4F5E" stroke-width="1.2" stroke-dasharray="5 3"/>
+  <text x="805" y="176" text-anchor="middle" fill="#E8E1D3" font-family="monospace" font-size="12" font-weight="700">OPEN SOURCE &amp; CLOUD</text>
+  <text x="805" y="198" text-anchor="middle" fill="#8E9AA3" font-family="monospace" font-size="11">OVS · WAF/SIEM · DMZ</text>
+  <text x="805" y="216" text-anchor="middle" fill="#8E9AA3" font-family="monospace" font-size="11">OpenStack · Master Cyber</text>
+</svg>
